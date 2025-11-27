@@ -1,0 +1,76 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ClassDiagram MajorVersion="1" MinorVersion="1">
+  <Class Name="FinalsOOPproject.Recipe">
+    <Position X="5.5" Y="3.75" Width="2.25" />
+    <TypeIdentifier>
+      <HashCode>AAABAAAAAAAAEBAAAACAACQAAAAIgAAAAAAAAAAACAg=</HashCode>
+      <FileName>Recipe.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" />
+  </Class>
+  <Class Name="FinalsOOPproject.MainDish">
+    <Position X="3.5" Y="8.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAIBAAAAAAACEBAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>MainDish.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="FinalsOOPproject.Beverage">
+    <Position X="8.5" Y="8.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAABAAAAAAAAkBAAAAAAAAAABAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Bevarage.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="FinalsOOPproject.RecipeManager">
+    <Position X="12.75" Y="3.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>ABAAAAACAAAABAAhAAAEAQAAACAAIEAAAAAAAQhAIAE=</HashCode>
+      <FileName>RecipeManager.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" />
+  </Class>
+  <Class Name="FinalsOOPproject.Program">
+    <Position X="12.75" Y="8" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AQggAAAIAAgAAAAAEAAAAgAAAAAAAAAAAAAABAgAACA=</HashCode>
+      <FileName>Program.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="FinalsOOPproject.ConsoleUI">
+    <Position X="12.75" Y="11.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>BBAABAAAAAAAAQAAAAAAACQAAgAIAAEEEAAAAMAAAAA=</HashCode>
+      <FileName>ConsoleUI.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="FinalsOOPproject.UserAccount">
+    <Position X="17" Y="4" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AACAAAAAAAAAAAAAAQAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>UserManager.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="FinalsOOPproject.UserManager">
+    <Position X="17" Y="0.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>MAAAAAAAAAgEAAAAAAAAAAAAAgAAAAAAAAJAAAQAIAA=</HashCode>
+      <FileName>UserManager.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Interface Name="FinalsOOPproject.IRecipeActions">
+    <Position X="5.75" Y="0.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAABAAAAAAAAEBAAAACAAAAAAAAAgAAAAAAAAAAAAAg=</HashCode>
+      <FileName>IRecipeActions.cs</FileName>
+    </TypeIdentifier>
+  </Interface>
+  <Interface Name="FinalsOOPproject.IRecipeManager">
+    <Position X="12.75" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>ABAAAAAAAAAAAAABAAAEAQAAACAAIAAAAAAAAAgAAAE=</HashCode>
+      <FileName>IRecipeManager.cs</FileName>
+    </TypeIdentifier>
+  </Interface>
+  <Font Name="Segoe UI" Size="9" />
+</ClassDiagram>
